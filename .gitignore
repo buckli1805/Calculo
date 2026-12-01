@@ -1,0 +1,16 @@
+# Metadatos del sistema operativo
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Archivos temporales y copias de editores
+*.swp
+*.swo
+*.tmp
+*~
+
+# Cachés locales de Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
